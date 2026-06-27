@@ -1,0 +1,280 @@
+/* =================================================== */
+/* SISTEMA DE ESTILOS PREMIUM INDEPENDIENTE: URBANSTYLE */
+/* =================================================== */
+
+/* Configuración General y Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+}
+
+body.urban-body {
+    background-color: #0b0b0e;
+    color: #ffffff;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+.urban-wrapper {
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+/* Header de la marca */
+.urban-header {
+    margin-bottom: 35px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.brand-logo {
+    font-size: 2.2rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: -0.5px;
+}
+
+.text-cherry {
+    color: #b91c1c;
+}
+
+.brand-subtitle {
+    font-size: 0.85rem;
+    color: #9ca3af;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 4px;
+}
+
+/* Distribución Maqueta: Rejilla de Dos Columnas Nativa */
+.urban-admin-grid {
+    display: flex;
+    gap: 30px;
+    align-items: stretch;
+}
+
+.urban-panel-box {
+    border-radius: 12px;
+    padding: 30px;
+}
+
+/* Caja del Formulario (Ocupa el 42% del ancho) */
+.form-side {
+    flex: 42%;
+    background-color: #121216;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+/* Caja de la Vitrina (Ocupa el 58% del ancho) */
+.view-side {
+    flex: 58%;
+    background-color: #0f0f12;
+    border: 1px solid rgba(255, 255, 255, 0.03);
+    display: flex;
+    flex-direction: column;
+}
+
+/* Títulos de los Paneles */
+.panel-title {
+    font-size: 1rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 25px;
+    border-left: 4px solid #b91c1c;
+    padding-left: 12px;
+    line-height: 1.2;
+}
+
+/* Estilos de Elementos del Formulario (Solución a textos oscuros) */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-label {
+    display: block;
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: #9ca3af; /* Gris claro perfectamente visible */
+    text-transform: uppercase;
+    margin-bottom: 8px;
+    letter-spacing: 0.5px;
+}
+
+.form-input {
+    width: 100%;
+    background-color: #18181c;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 6px;
+    padding: 12px 14px;
+    color: #ffffff;
+    font-size: 0.9rem;
+    transition: all 0.2s ease;
+}
+
+.form-input:focus {
+    outline: none;
+    border-color: #b91c1c;
+    box-shadow: 0 0 0 3px rgba(185, 28, 28, 0.25);
+}
+
+textarea.form-input {
+    resize: none;
+}
+
+/* Botón de Lanzamiento */
+.btn-submit-urban {
+    width: 100%;
+    background-color: #b91c1c;
+    color: #ffffff;
+    border: none;
+    padding: 14px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+.btn-submit-urban:hover {
+    background-color: #991b1b;
+}
+
+.btn-submit-urban:active {
+    transform: scale(0.99);
+}
+
+/* Cabecera Vitrina y Contador */
+.vitrina-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.counter-badge {
+    background-color: #b91c1c;
+    padding: 5px 14px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 750;
+    letter-spacing: 0.5px;
+}
+
+/* Área de despliegue con scroll */
+.drops-display-area {
+    max-height: 400px;
+    overflow-y: auto;
+    flex-grow: 1;
+    padding-right: 5px;
+}
+
+/* Estado Vacío */
+.empty-display {
+    text-align: center;
+    padding: 60px 20px;
+    color: #4b5563;
+}
+
+.empty-icon {
+    font-size: 2.5rem;
+    margin-bottom: 12px;
+}
+
+.empty-title {
+    font-weight: 700;
+    font-size: 0.85rem;
+    color: #9ca3af;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+}
+
+.empty-subtitle {
+    font-size: 0.8rem;
+    color: #6b7280;
+}
+
+/* Tarjetas Inyectadas por JS */
+.card-item-drop {
+    background-color: #141418;
+    border-left: 4px solid #b91c1c;
+    padding: 18px;
+    border-radius: 0 8px 8px 0;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    animation: dropFadeIn 0.3s ease-out;
+    border-top: 1px solid rgba(255,255,255,0.02);
+    border-right: 1px solid rgba(255,255,255,0.02);
+    border-bottom: 1px solid rgba(255,255,255,0.02);
+}
+
+@keyframes dropFadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.drop-info h4 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 4px;
+}
+
+.drop-info .tag-cat {
+    font-size: 0.68rem;
+    font-weight: 700;
+    color: #ef4444;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    display: inline-block;
+    margin-bottom: 8px;
+}
+
+.drop-info p {
+    font-size: 0.85rem;
+    color: #9ca3af;
+    line-height: 1.4;
+}
+
+.btn-delete-drop {
+    background: transparent;
+    border: none;
+    color: #4b5563;
+    font-size: 1.3rem;
+    cursor: pointer;
+    line-height: 1;
+    padding: 0 5px;
+    transition: color 0.2s;
+}
+
+.btn-delete-drop:hover {
+    color: #ef4444;
+}
+
+/* Alertas Locales Estilizadas */
+.urban-alert {
+    padding: 12px 15px;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+.alert-danger { background: #2d1616; color: #fca5a5; border: 1px solid #7f1d1d; }
+.alert-success { background: #14271c; color: #86efac; border: 1px solid #14532d; }
+
+/* Barra de Scroll Personalizada */
+.style-scroll::-webkit-scrollbar { width: 5px; }
+.style-scroll::-webkit-scrollbar-track { background: transparent; }
+.style-scroll::-webkit-scrollbar-thumb { background-color: #b91c1c; border-radius: 10px; }
+
+/* Adaptabilidad para Celulares */
+@media (max-width: 768px) {
+    .urban-admin-grid { flex-direction: column; }
+    body.urban-body { padding: 20px 10px; }
+}
